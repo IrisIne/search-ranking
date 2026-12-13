@@ -1,0 +1,6 @@
+[
+  {"final_model":"final_cat","validation_model":"cat_lexical","kind":"raw","weight":0.5},
+  {"final_model":"final_xendcg","validation_model":"advanced_xendcg","kind":"raw","weight":0.25},
+  {"final_model":"final_lgb42","validation_model":"advanced_xent15","kind":"probability","weight":0.125},
+  {"final_model":"final_lgb7","validation_model":"advanced_seed7","kind":"probability","weight":0.125}
+]
